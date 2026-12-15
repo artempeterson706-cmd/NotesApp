@@ -8,7 +8,7 @@ CREATE TABLE notes(
     creation_date DATE DEFAULT now()
 )
 
-INSERT INTO notes (id, title, description, date) VALUES (DEFAULT, 'test1', '{
+INSERT INTO notes (id, title, description, date) VALUES (DEFAULT, 'zanashix', '{
     "type": "doc",
     "content": [
         {
@@ -16,7 +16,7 @@ INSERT INTO notes (id, title, description, date) VALUES (DEFAULT, 'test1', '{
             "content": [
                 {
                     "type": "text",
-                    "text": "aaaaaaaaaa"
+                    "text": "zov"
                 },
                 {
                     "type": "text",
@@ -25,7 +25,7 @@ INSERT INTO notes (id, title, description, date) VALUES (DEFAULT, 'test1', '{
                             "type": "bold"
                         }
                     ],
-                    "text": "aaaaaa"
+                    "text": "zov"
                 }
             ]
         }
