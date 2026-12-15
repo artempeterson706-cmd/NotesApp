@@ -30,4 +30,4 @@ INSERT INTO notes (id, title, description, date) VALUES (DEFAULT, 'zanashix', '{
             ]
         }
     ]
-}', '2026-11-09')
+}', '2026-12-11')
